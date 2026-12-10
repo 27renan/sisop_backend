@@ -7,7 +7,7 @@ class DetailUserService {
         id: user_id,
       },
       select: {
-        id: false,
+        id: true,
         nome: true,
         email: true,
         role: true,
